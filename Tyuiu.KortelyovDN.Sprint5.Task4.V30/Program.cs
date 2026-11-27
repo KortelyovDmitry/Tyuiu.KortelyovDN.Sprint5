@@ -15,15 +15,6 @@ namespace Tyuiu.KortelyovDN.Sprint5.Task4.V30
             string path = @"C:\DataSprint5\InPutDataFileTask4V0.txt";
             Console.WriteLine("Данные находятся в файле: " + path);
 
-            if (File.Exists(path))
-            {
-                Console.WriteLine("Значение в файле (X): " + File.ReadAllText(path).Trim());
-            }
-            else
-            {
-                Console.WriteLine("Внимание: файл не найден по пути " + path);
-            }
-
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
             Console.WriteLine("***************************************************************************");
