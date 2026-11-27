@@ -1,5 +1,4 @@
-﻿using System.Globalization;
-using tyuiu.cources.programming.interfaces.Sprint5;
+﻿using tyuiu.cources.programming.interfaces.Sprint5;
 
 namespace Tyuiu.KortelyovDN.Sprint5.Task4.V30.Lib
 {
@@ -8,6 +7,8 @@ namespace Tyuiu.KortelyovDN.Sprint5.Task4.V30.Lib
         public double LoadFromDataFile(string path)
         {
             string strX = File.ReadAllText(path).Trim();
+
+            strX = strX.Replace(".", ",");
 
             double x = Convert.ToDouble(strX);
 
