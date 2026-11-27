@@ -29,7 +29,7 @@ namespace Tyuiu.KortelyovDN.Sprint5.Task3.V4
             {
                 double result = reader.ReadDouble();
                 Console.WriteLine("Значение из файла: " + result);
-            }
+            } 
 
             Console.ReadKey();
         }
