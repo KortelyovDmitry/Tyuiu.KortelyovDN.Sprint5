@@ -10,7 +10,7 @@ namespace Tyuiu.KortelyovDN.Sprint5.Task6.V25.Lib
 
             using (StreamReader reader = new StreamReader(path))
             {
-                string? line;
+                string line;
                 while ((line = reader.ReadLine()) != null)
                 {
                     for (int i = 0; i < line.Length; i++)
